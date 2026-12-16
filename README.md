@@ -1,6 +1,8 @@
 # Irisport Homebrew Tap
 
 ```bash
+brew tap irisport/tap
+brew trust irisport/tap
 brew install --cask irisport/tap/irisport
 ```
 

@@ -9,7 +9,7 @@ cask "irisport" do
   desc "macOS menu bar task inbox and quota monitor for AI coding agents"
   homepage "https://github.com/JacoryCYJin/irisport"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
   depends_on arch: :arm64
 
   app "Irisport.app"
